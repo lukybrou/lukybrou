@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
+<title id="title">Douglas Ortega — Product Strategist</title>
+<desc id="desc">Nombre sobre fondo negro con una línea roja que recorre la imagen.</desc>
+<rect width="1200" height="270" rx="8" fill="#100f0e"/>
+<path d="M-20 215 C160 280 300 196 438 185 S650 240 788 185 S1010 85 1220 136" fill="none" stroke="#ff3b12" stroke-width="2"/>
+<text x="60" y="115" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" fill="#f6f1e7">Douglas Ortega</text>
+<text x="64" y="162" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#f6f1e7">Product Strategist</text>
+</svg>
