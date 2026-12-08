@@ -1,16 +1,18 @@
-## Hi there 👋
+![Douglas Ortega · Product Strategist](banner.svg)
 
-<!--
-**lukybrou/lukybrou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## De la idea al producto en uso.
 
-Here are some ideas to get you started:
+Conecto estrategia, experiencia y tecnología para crear soluciones digitales útiles. Ayudo a empresas a decidir qué vale la pena construir y acompaño a sus equipos hasta que sus clientes lo usan.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### En qué trabajo
+
+- **Estrategia de producto** · De la oportunidad a una propuesta clara.
+- **Experiencia y producto web** · Diseño y desarrollo de experiencias para clientes y equipos.
+- **Automatización e IA** · Conexión de herramientas y procesos para apoyar el trabajo diario.
+
+### Proyectos seleccionados
+
+- [**VoiceIME**](https://github.com/lukybrou/voiceime) · Teclado para Android con dictado por voz asistido por IA.
+- [**LiveDub**](https://github.com/lukybrou/livedub) · Extensión de Chrome para doblaje en vivo de vídeos del inglés al español.
+
+[Conocé mi trabajo en douglasortega.dev →](https://douglasortega.dev)
